@@ -1,6 +1,6 @@
 {
- "atualizadoEm": "2026-11-30T08:15:38",
- "fonte": "Exportação de pedidos da Nuvemshop (Vendas-a4ac92b0-77ea-4573-86d3-ed61414a335b.csv) + lançamentos manuais + leitura semanal do admin Nuvemshop (19/10/2026) + leitura semanal do admin Nuvemshop (09/11/2026) + leitura semanal do admin Nuvemshop (23/11/2026) + leitura semanal do admin Nuvemshop (30/11/2026)",
+ "atualizadoEm": "2026-12-07T08:30:00",
+ "fonte": "Exportação de pedidos da Nuvemshop (Vendas-a4ac92b0-77ea-4573-86d3-ed61414a335b.csv) + lançamentos manuais + leitura semanal do admin Nuvemshop (19/10/2026) + leitura semanal do admin Nuvemshop (09/11/2026) + leitura semanal do admin Nuvemshop (23/11/2026) + leitura semanal do admin Nuvemshop (30/11/2026) + leitura semanal do admin Nuvemshop (07/12/2026)",
  "pedidos": [
   {
    "numero": 354,
@@ -10003,6 +10003,141 @@
    "caixas": null,
    "observacao": null,
    "verificadoNoPainel": null
+  },
+  {
+   "numero": 355,
+   "data": "2026-11-30T18:06:00",
+   "statusPedido": "Aberto",
+   "statusPagamento": "Recebido",
+   "statusEnvio": "Por embalar",
+   "cancelado": false,
+   "canal": "Mobile",
+   "formaEntrega": "Retirada no Atêlie",
+   "formaPagamento": "Nuvem Pago",
+   "meioPagamento": "Cartão de crédito (Mastercard)",
+   "parcelas": 2,
+   "cupom": "STARGIGIRL",
+   "subtotal": 194.7,
+   "desconto": 19.47,
+   "frete": 0,
+   "total": 175.23,
+   "taxas": 8.57,
+   "juros": 10.3,
+   "liquido": 156.36,
+   "estorno": null,
+   "dataPagamento": "30/11/2026",
+   "linkAdmin": "https://stargi3.lojavirtualnuvem.com.br/admin/orders/2138191664",
+   "custoEtiqueta": null,
+   "itens": [
+    {
+     "nome": "Necessaire Bordada (M, Marrom, rosa)",
+     "nomeLoja": "Necessaire Bordada (M, Marrom, rosa)",
+     "preco": 69.9,
+     "qtd": 1,
+     "sku": null
+    },
+    {
+     "nome": "Necessaire Bordada (M, Azul claro, marrom)",
+     "nomeLoja": "Necessaire Bordada (M, Azul claro, marrom)",
+     "preco": 69.9,
+     "qtd": 1,
+     "sku": null
+    },
+    {
+     "nome": "Necessaire Polka Dots (P, Rosa)",
+     "nomeLoja": "Necessaire Polka Dots (P, Rosa)",
+     "preco": 54.9,
+     "qtd": 1,
+     "sku": null
+    }
+   ],
+   "taxasFonte": "nuvemshop",
+   "caixas": null,
+   "verificadoNoPainel": true,
+   "observacao": "Conferido no painel da Nuvemshop em 07/12/2026 (atualização semanal)."
+  },
+  {
+   "numero": 356,
+   "data": "2026-12-05T19:04:00",
+   "statusPedido": "Aberto",
+   "statusPagamento": "Recebido",
+   "statusEnvio": "Por embalar",
+   "cancelado": false,
+   "canal": "Mobile",
+   "formaEntrega": "Nuvem Envio - Correios SEDEX",
+   "formaPagamento": "Nuvem Pago",
+   "meioPagamento": "Cartão de crédito (Visa)",
+   "parcelas": 2,
+   "cupom": null,
+   "subtotal": 139.8,
+   "desconto": 0,
+   "frete": 12.03,
+   "total": 151.83,
+   "taxas": 7.47,
+   "juros": 8.93,
+   "liquido": 135.43,
+   "estorno": null,
+   "dataPagamento": "05/12/2026",
+   "linkAdmin": "https://stargi3.lojavirtualnuvem.com.br/admin/orders/2143335001",
+   "custoEtiqueta": 11.03,
+   "itens": [
+    {
+     "nome": "Necessaire Bordada (M, Xadrez rosa, rosa)",
+     "nomeLoja": "Necessaire Bordada (M, Xadrez rosa, rosa)",
+     "preco": 69.9,
+     "qtd": 1,
+     "sku": null
+    },
+    {
+     "nome": "Necessaire Bordada (M, Azul claro, rosa)",
+     "nomeLoja": "Necessaire Bordada (M, Azul claro, rosa)",
+     "preco": 69.9,
+     "qtd": 1,
+     "sku": null
+    }
+   ],
+   "taxasFonte": "nuvemshop",
+   "caixas": null,
+   "verificadoNoPainel": true,
+   "observacao": "Conferido no painel da Nuvemshop em 07/12/2026 (atualização semanal)."
+  },
+  {
+   "numero": 357,
+   "data": "2026-12-06T10:35:00",
+   "statusPedido": "Aberto",
+   "statusPagamento": "Recebido",
+   "statusEnvio": "Por embalar",
+   "cancelado": false,
+   "canal": "Mobile",
+   "formaEntrega": "Retirada no Atêlie",
+   "formaPagamento": "Nuvem Pago",
+   "meioPagamento": "Pix",
+   "parcelas": null,
+   "cupom": null,
+   "subtotal": 69.9,
+   "desconto": 3.5,
+   "frete": 0,
+   "total": 66.4,
+   "taxas": 0.66,
+   "juros": 0,
+   "liquido": 65.74,
+   "estorno": null,
+   "dataPagamento": "06/12/2026",
+   "linkAdmin": "https://stargi3.lojavirtualnuvem.com.br/admin/orders/2143805393",
+   "custoEtiqueta": null,
+   "itens": [
+    {
+     "nome": "Necessaire Bordada (M, Marrom, rosa)",
+     "nomeLoja": "Necessaire Bordada (M, Marrom, rosa)",
+     "preco": 69.9,
+     "qtd": 1,
+     "sku": null
+    }
+   ],
+   "taxasFonte": "nuvemshop",
+   "caixas": null,
+   "verificadoNoPainel": true,
+   "observacao": "Conferido no painel da Nuvemshop em 07/12/2026 (atualização semanal)."
   }
  ]
 }
